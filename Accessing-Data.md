@@ -20,7 +20,7 @@ setenv('PATH', [PATH ':/usr/local/Cellar/wget/1.19.5/bin'])
 
 ## Downloading files from API
 
-I've written a madrigalDownloadData.m with inspiration of the Example code provided by Madrigal. 
+I've written a madrigalDownloadData.m with inspiration from the Example code provided by Madrigal. 
 
 I've specified the start data and end data of the files that I want to access along with the machine code. As of now, it's being used a script, rather than a function but can be easily converted. It is commented in the code below: 
 
@@ -44,6 +44,8 @@ expFileArray = getExperimentFilesWeb(cgiurl, expArray(10).id);
 % download that data file in simple format
 result = madDownloadFile(cgiurl, expFileArray(12).name, sprintf('/Users/ashakigumbs/Documents/MATLAB/Research_Semeter_Group/madmatlab/Zenith+single-pulse+basic+parameters.hdf5'), 'Ashaki Gumbs', 'agumbs@bu.edu', 'Boston University', 'hdf5');
 ```
+
+Madrigal also offers a globalDownload.m function that will download all of the files from a specific instrument within a given date. However, it is difficult to sort through the names without have to reference the expFileArray file. 
 
 
 

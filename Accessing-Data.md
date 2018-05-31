@@ -45,7 +45,7 @@ expFileArray = getExperimentFilesWeb(cgiurl, expArray(10).id);
 result = madDownloadFile(cgiurl, expFileArray(12).name, sprintf('/Users/ashakigumbs/Documents/MATLAB/Research_Semeter_Group/madmatlab/Zenith+single-pulse+basic+parameters.hdf5'), 'Ashaki Gumbs', 'agumbs@bu.edu', 'Boston University', 'hdf5');
 ```
 
-Madrigal also offers a globalDownload.m function that will download all of the files from a specific instrument within a given date. However, it is difficult to sort through the names without have to reference the expFileArray file. 
+Madrigal also offers a globalDownload.m function that will download all of the files from a specific instrument within a given date. However, it is difficult to sort through the names without have to reference the expFileArray.m matrix. 
 
 
 

@@ -8,9 +8,6 @@ This project uses data from [Millstone-Hill ](https://en.wikipedia.org/wiki/Mill
 
 
 
-# Accessing Data 
-
-The Madrigal Database at Haystack Observatory offers functions to download data through an API. It is recommended that one downloads in hdf5 format since MATLAB has built in functions designed to work with these. 
 
  
 
